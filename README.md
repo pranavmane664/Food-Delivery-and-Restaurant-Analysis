@@ -1,25 +1,72 @@
 # Food Delivery and Restaurant Analysis
 
-## Project overview
-A beginner-friendly Python Data Analytics project that studies food orders, restaurant performance, delivery time, customer ratings and revenue.
+## Project Overview
+This project analyzes food delivery data to understand customer ordering patterns, restaurant performance, delivery efficiency, customer ratings and revenue trends.
 
-## Tools
+## Technologies Used
 - Python
-- Pandas and NumPy
-- Matplotlib and Seaborn
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
 
-## Files
-- `food_delivery_dataset.csv` — sample dataset with 600 orders
-- `food_delivery_analysis.py` — analysis and visualization code
-- `dashboard.png` — generated after running the script
-- `charts/` — generated individual plots and summary CSV files
+## Dataset
+The dataset contains 600 sample food delivery orders with 13 columns, including:
+- Order ID and Customer ID
+- Restaurant Name and Food Category
+- Order Date and Order Time
+- Delivery Time and Order Amount
+- Delivery Charge and Customer Rating
+- City, Payment Method and Delivery Partner
 
-## How to run on Windows
-1. Install Python.
-2. Open the project folder in File Explorer.
-3. Click the address bar, type `cmd`, and press Enter.
-4. Run: `py -m pip install pandas numpy matplotlib seaborn`
-5. Run: `py food_delivery_analysis.py`
+**Note:** This is a synthetic dataset created for educational and portfolio purposes.
 
-## Notes
-The included dataset is synthetic sample data created for learning and demonstration. The results are not real company results. The script calculates all answers from the CSV when it runs.
+## Business Questions
+1. Which restaurant receives the highest number of orders?
+2. Which food category is most popular?
+3. During which hours are orders highest?
+4. Which city generates the highest revenue?
+5. What is the average delivery time?
+6. Is delivery time related to customer ratings?
+7. Which restaurant has the highest average order value?
+8. How do orders and revenue change over time?
+
+## Visualizations
+- Daily Order Trends
+- Restaurant-wise Orders
+- Food Category Distribution
+- Delivery Time Histogram
+- Delivery Time vs Customer Ratings
+- Restaurant Delivery Performance
+- Orders vs Revenue (Twin Y-axis)
+- Correlation Heatmap
+- Hourly Order Analysis
+- Professional Analytics Dashboard
+
+## Dashboard Preview
+
+![Food Delivery Dashboard](dashboard.png)
+
+## How to Run the Project
+
+Install required libraries:
+
+```bash
+py -m pip install pandas numpy matplotlib seaborn
+```
+
+Run the Python file:
+
+```bash
+py food_delivery_analysis.py
+```
+
+## Key Skills Demonstrated
+- Data Cleaning and Analysis
+- Exploratory Data Analysis
+- Business Data Analysis
+- Data Visualization
+- Revenue and Performance Analysis
+
+## Author
+Pranav Pradip Mane
