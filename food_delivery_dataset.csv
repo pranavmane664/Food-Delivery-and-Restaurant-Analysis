@@ -1,0 +1,601 @@
+Order_ID,Customer_ID,Restaurant_Name,Food_Category,Order_Date,Order_Time,Delivery_Time,Order_Amount,Delivery_Charge,Rating,City,Payment_Method,Delivery_Partner
+FD10001,C1132,Pizza Hub,Pizza,2026-01-09,20:03:00,25,1295,20,5,Hyderabad,UPI,Neha
+FD10002,C1069,Spice Garden,Pizza,2026-03-11,12:28:00,26,743,50,5,Hyderabad,Wallet,Amit
+FD10003,C1219,Royal Biryani,Burgers,2026-02-28,18:27:00,60,566,50,3,Pune,Cash,Priya
+FD10004,C1177,Spice Garden,Burgers,2026-02-09,17:15:00,53,257,25,5,Hyderabad,Credit Card,Rahul
+FD10005,C1192,Spice Garden,Healthy,2026-02-08,20:07:00,31,618,25,4,Nagpur,UPI,Vikram
+FD10006,C1237,Pizza Hub,Burgers,2026-03-19,17:02:00,31,422,35,5,Hyderabad,Cash,Arjun
+FD10007,C1062,Spice Garden,Indian,2026-01-08,16:00:00,24,1370,35,5,Hyderabad,Cash,Rahul
+FD10008,C1022,Burger Point,South Indian,2026-03-04,18:28:00,16,795,50,5,Pune,UPI,Kiran
+FD10009,C1145,Royal Biryani,Pizza,2026-01-19,14:05:00,34,295,30,4,Nagpur,UPI,Rahul
+FD10010,C1081,Tandoori Treats,Desserts,2026-01-09,12:57:00,25,206,20,5,Bengaluru,Cash,Amit
+FD10011,C1108,Royal Biryani,Indian,2026-02-17,17:14:00,34,1208,30,5,Nagpur,Cash,Kiran
+FD10012,C1058,Tandoori Treats,Burgers,2026-03-29,16:39:00,19,1312,35,5,Mumbai,UPI,Amit
+FD10013,C1099,Burger Point,Burgers,2026-03-08,14:40:00,27,1096,35,4,Nagpur,UPI,Neha
+FD10014,C1098,Tandoori Treats,South Indian,2026-03-10,16:29:00,36,278,35,5,Mumbai,UPI,Arjun
+FD10015,C1087,Green Bowl,Indian,2026-03-06,16:53:00,39,245,50,4,Hyderabad,Debit Card,Sneha
+FD10016,C1185,Pizza Hub,South Indian,2026-03-12,15:06:00,39,373,40,5,Mumbai,Wallet,Amit
+FD10017,C1148,Pasta House,Burgers,2026-02-16,16:14:00,22,1081,25,5,Nagpur,UPI,Sneha
+FD10018,C1118,Pizza Hub,Healthy,2026-01-12,19:15:00,44,1099,30,5,Hyderabad,UPI,Amit
+FD10019,C1028,Spice Garden,Burgers,2026-03-17,15:08:00,27,1192,40,4,Mumbai,UPI,Neha
+FD10020,C1142,Pizza Hub,Indian,2026-02-10,22:17:00,41,244,30,4,Pune,UPI,Kiran
+FD10021,C1043,Burger Point,Burgers,2026-02-15,21:18:00,35,316,30,5,Mumbai,Debit Card,Kiran
+FD10022,C1078,Burger Point,Pizza,2026-02-03,17:45:00,21,1272,25,5,Hyderabad,Cash,Arjun
+FD10023,C1103,Green Bowl,Pizza,2026-01-17,15:18:00,32,1308,25,5,Mumbai,UPI,Arjun
+FD10024,C1035,Dosa Corner,Healthy,2026-03-25,18:52:00,39,1048,40,4,Bengaluru,UPI,Kiran
+FD10025,C1097,Pizza Hub,Burgers,2026-03-12,20:46:00,41,255,50,5,Hyderabad,UPI,Arjun
+FD10026,C1066,Green Bowl,Indian,2026-02-27,19:54:00,34,207,40,5,Pune,Debit Card,Neha
+FD10027,C1212,Pizza Hub,Indian,2026-02-06,20:06:00,50,191,25,3,Hyderabad,Cash,Kiran
+FD10028,C1214,Tandoori Treats,Indian,2026-03-16,18:59:00,45,1005,20,4,Hyderabad,Cash,Sneha
+FD10029,C1001,Spice Garden,Indian,2026-02-19,18:36:00,32,1202,20,5,Bengaluru,UPI,Priya
+FD10030,C1150,Spice Garden,Healthy,2026-02-09,15:58:00,43,928,30,4,Pune,Wallet,Kiran
+FD10031,C1160,Green Bowl,Indian,2026-02-10,19:21:00,54,455,35,3,Pune,UPI,Sneha
+FD10032,C1094,Royal Biryani,South Indian,2026-01-21,13:57:00,55,1089,50,4,Hyderabad,Debit Card,Sneha
+FD10033,C1117,Tandoori Treats,Indian,2026-01-09,19:35:00,23,195,50,5,Bengaluru,Debit Card,Rahul
+FD10034,C1197,Green Bowl,Indian,2026-02-19,20:04:00,26,1180,20,5,Hyderabad,Cash,Sneha
+FD10035,C1094,Tandoori Treats,South Indian,2026-03-21,12:24:00,50,1261,40,4,Nagpur,Debit Card,Vikram
+FD10036,C1016,Burger Point,Pizza,2026-01-06,18:08:00,24,1039,25,5,Hyderabad,UPI,Kiran
+FD10037,C1093,Spice Garden,Pizza,2026-03-19,11:56:00,22,1245,25,5,Hyderabad,Cash,Rahul
+FD10038,C1063,Spice Garden,Desserts,2026-03-16,19:18:00,30,870,35,5,Mumbai,UPI,Neha
+FD10039,C1095,Spice Garden,Desserts,2026-01-25,11:13:00,39,719,20,5,Hyderabad,UPI,Arjun
+FD10040,C1057,Pizza Hub,Chinese,2026-02-26,22:33:00,34,532,30,5,Mumbai,UPI,Kiran
+FD10041,C1037,Green Bowl,Indian,2026-01-15,12:25:00,28,1299,35,5,Hyderabad,UPI,Arjun
+FD10042,C1246,Burger Point,Healthy,2026-03-10,22:05:00,28,1012,25,4,Nagpur,UPI,Rahul
+FD10043,C1032,Green Bowl,Desserts,2026-03-05,20:48:00,28,363,35,5,Nagpur,UPI,Priya
+FD10044,C1176,Burger Point,Desserts,2026-02-01,18:50:00,26,1344,30,5,Nagpur,Cash,Kiran
+FD10045,C1179,Royal Biryani,Indian,2026-01-07,20:44:00,58,195,40,4,Hyderabad,UPI,Kiran
+FD10046,C1154,Royal Biryani,Pizza,2026-03-29,20:37:00,38,872,25,5,Nagpur,UPI,Vikram
+FD10047,C1227,Pizza Hub,Pizza,2026-02-10,22:24:00,44,363,20,3,Bengaluru,Wallet,Kiran
+FD10048,C1001,Pizza Hub,Indian,2026-03-22,14:32:00,30,970,35,4,Hyderabad,Wallet,Neha
+FD10049,C1075,Green Bowl,Chinese,2026-03-03,18:31:00,33,648,25,5,Hyderabad,UPI,Amit
+FD10050,C1046,Royal Biryani,Pizza,2026-03-12,11:09:00,28,679,40,5,Nagpur,UPI,Kiran
+FD10051,C1144,Pizza Hub,Pizza,2026-03-10,18:04:00,12,979,20,5,Hyderabad,Cash,Rahul
+FD10052,C1158,Pizza Hub,Indian,2026-01-18,13:15:00,21,1087,35,5,Mumbai,Credit Card,Priya
+FD10053,C1224,Royal Biryani,Burgers,2026-02-02,18:27:00,17,606,50,5,Nagpur,UPI,Rahul
+FD10054,C1094,Royal Biryani,Indian,2026-02-12,18:09:00,13,1397,20,5,Hyderabad,Credit Card,Neha
+FD10055,C1058,Spice Garden,Burgers,2026-02-14,17:06:00,23,758,25,5,Mumbai,UPI,Amit
+FD10056,C1231,Burger Point,Indian,2026-01-04,18:51:00,48,325,50,4,Mumbai,UPI,Neha
+FD10057,C1168,Dosa Corner,Desserts,2026-02-19,19:22:00,35,128,35,4,Hyderabad,Credit Card,Arjun
+FD10058,C1191,Spice Garden,Indian,2026-01-14,20:35:00,48,379,25,5,Bengaluru,Cash,Arjun
+FD10059,C1111,Dosa Corner,Burgers,2026-03-08,17:31:00,39,1004,25,5,Hyderabad,Debit Card,Sneha
+FD10060,C1111,Spice Garden,Indian,2026-03-03,18:44:00,43,810,40,5,Pune,UPI,Kiran
+FD10061,C1097,Green Bowl,Indian,2026-03-25,22:44:00,26,552,50,5,Bengaluru,UPI,Sneha
+FD10062,C1187,Burger Point,Indian,2026-03-09,12:17:00,40,736,30,5,Hyderabad,UPI,Neha
+FD10063,C1052,Spice Garden,Indian,2026-02-02,12:50:00,42,1192,30,5,Bengaluru,UPI,Vikram
+FD10064,C1243,Dosa Corner,Indian,2026-03-29,11:22:00,29,851,40,5,Hyderabad,UPI,Amit
+FD10065,C1043,Burger Point,Burgers,2026-02-06,19:50:00,41,194,25,4,Pune,Cash,Amit
+FD10066,C1115,Pasta House,Healthy,2026-01-30,16:24:00,41,182,25,5,Hyderabad,Cash,Rahul
+FD10067,C1078,Pizza Hub,Indian,2026-03-23,20:06:00,30,737,40,5,Mumbai,Cash,Kiran
+FD10068,C1160,Dosa Corner,Burgers,2026-02-03,19:45:00,24,637,25,5,Nagpur,UPI,Kiran
+FD10069,C1170,Dosa Corner,Healthy,2026-01-07,15:01:00,23,1208,40,5,Bengaluru,UPI,Priya
+FD10070,C1229,Green Bowl,Indian,2026-02-12,21:46:00,36,866,30,5,Bengaluru,Credit Card,Kiran
+FD10071,C1197,Pizza Hub,Pizza,2026-03-13,19:02:00,38,1088,50,5,Mumbai,UPI,Amit
+FD10072,C1062,Royal Biryani,Indian,2026-01-18,15:12:00,27,869,20,5,Nagpur,Debit Card,Kiran
+FD10073,C1051,Green Bowl,Indian,2026-02-11,16:36:00,35,561,50,5,Mumbai,UPI,Rahul
+FD10074,C1221,Pasta House,Burgers,2026-01-12,15:56:00,41,961,25,4,Bengaluru,Cash,Amit
+FD10075,C1121,Burger Point,Desserts,2026-03-03,12:24:00,41,915,20,5,Mumbai,Debit Card,Arjun
+FD10076,C1024,Pizza Hub,Desserts,2026-02-12,12:07:00,51,1041,40,4,Bengaluru,Cash,Priya
+FD10077,C1206,Spice Garden,Desserts,2026-01-30,22:13:00,48,362,35,4,Hyderabad,Cash,Sneha
+FD10078,C1162,Royal Biryani,Pizza,2026-01-21,17:53:00,25,941,50,5,Pune,Credit Card,Arjun
+FD10079,C1006,Pasta House,Indian,2026-02-20,16:43:00,52,485,20,5,Nagpur,UPI,Sneha
+FD10080,C1195,Spice Garden,Pizza,2026-03-02,19:06:00,30,1131,20,4,Hyderabad,Credit Card,Arjun
+FD10081,C1151,Royal Biryani,Indian,2026-03-26,18:23:00,45,1142,35,4,Hyderabad,Debit Card,Rahul
+FD10082,C1153,Dosa Corner,Indian,2026-02-09,22:15:00,36,919,50,4,Bengaluru,Wallet,Amit
+FD10083,C1216,Spice Garden,Indian,2026-01-15,20:10:00,31,1331,30,5,Pune,UPI,Sneha
+FD10084,C1123,Spice Garden,Burgers,2026-03-16,17:50:00,17,808,40,5,Hyderabad,UPI,Vikram
+FD10085,C1115,Royal Biryani,Pizza,2026-02-26,16:37:00,33,152,50,5,Pune,Credit Card,Rahul
+FD10086,C1154,Royal Biryani,Indian,2026-03-05,23:10:00,19,895,50,5,Pune,Cash,Rahul
+FD10087,C1049,Spice Garden,Chinese,2026-01-09,19:39:00,45,1115,35,4,Mumbai,UPI,Neha
+FD10088,C1037,Tandoori Treats,Pizza,2026-01-29,22:24:00,50,249,40,4,Bengaluru,UPI,Priya
+FD10089,C1210,Green Bowl,South Indian,2026-03-11,12:03:00,27,253,35,5,Bengaluru,UPI,Priya
+FD10090,C1053,Dosa Corner,Indian,2026-03-16,20:26:00,38,469,40,5,Mumbai,UPI,Rahul
+FD10091,C1126,Dosa Corner,Burgers,2026-02-09,18:11:00,28,1200,35,5,Mumbai,UPI,Amit
+FD10092,C1067,Tandoori Treats,Indian,2026-03-14,12:14:00,29,795,35,5,Pune,UPI,Amit
+FD10093,C1057,Green Bowl,Burgers,2026-03-17,18:52:00,43,1369,30,4,Bengaluru,UPI,Neha
+FD10094,C1149,Pizza Hub,Indian,2026-02-04,19:42:00,35,1237,35,5,Hyderabad,Wallet,Amit
+FD10095,C1200,Green Bowl,Indian,2026-03-22,08:08:00,52,830,40,4,Hyderabad,UPI,Rahul
+FD10096,C1110,Spice Garden,Healthy,2026-01-26,17:51:00,30,989,50,4,Bengaluru,UPI,Kiran
+FD10097,C1034,Royal Biryani,Pizza,2026-01-22,20:34:00,45,543,35,5,Bengaluru,UPI,Sneha
+FD10098,C1061,Spice Garden,Indian,2026-03-03,15:52:00,36,235,20,4,Hyderabad,UPI,Neha
+FD10099,C1041,Green Bowl,Desserts,2026-02-27,17:44:00,43,630,35,5,Mumbai,Wallet,Sneha
+FD10100,C1220,Spice Garden,Indian,2026-01-13,17:20:00,31,878,25,5,Pune,Debit Card,Kiran
+FD10101,C1079,Pizza Hub,Burgers,2026-03-16,15:32:00,35,353,20,5,Pune,UPI,Arjun
+FD10102,C1093,Pizza Hub,Burgers,2026-01-18,21:31:00,34,403,20,5,Hyderabad,UPI,Priya
+FD10103,C1017,Royal Biryani,Pizza,2026-03-14,20:43:00,27,139,35,5,Hyderabad,UPI,Neha
+FD10104,C1111,Tandoori Treats,Burgers,2026-01-01,12:14:00,42,1059,50,5,Mumbai,UPI,Priya
+FD10105,C1228,Spice Garden,Indian,2026-03-13,23:19:00,42,1271,35,4,Pune,UPI,Kiran
+FD10106,C1102,Dosa Corner,Chinese,2026-03-12,21:14:00,41,1179,30,5,Mumbai,UPI,Sneha
+FD10107,C1162,Dosa Corner,Indian,2026-03-12,15:17:00,50,606,20,5,Hyderabad,UPI,Arjun
+FD10108,C1045,Pizza Hub,Indian,2026-03-01,20:09:00,49,879,40,4,Bengaluru,Cash,Vikram
+FD10109,C1035,Royal Biryani,Pizza,2026-02-12,11:02:00,31,1349,20,5,Mumbai,UPI,Neha
+FD10110,C1182,Burger Point,South Indian,2026-03-05,23:56:00,39,876,50,4,Bengaluru,UPI,Sneha
+FD10111,C1016,Spice Garden,Chinese,2026-01-25,19:04:00,29,498,40,4,Hyderabad,Cash,Arjun
+FD10112,C1112,Green Bowl,Desserts,2026-03-12,19:53:00,35,553,50,4,Mumbai,UPI,Neha
+FD10113,C1079,Spice Garden,Healthy,2026-02-20,11:00:00,29,1050,25,5,Bengaluru,UPI,Arjun
+FD10114,C1004,Dosa Corner,Healthy,2026-02-11,21:46:00,51,691,20,5,Pune,UPI,Arjun
+FD10115,C1132,Dosa Corner,Burgers,2026-02-15,09:19:00,39,1191,25,5,Hyderabad,UPI,Rahul
+FD10116,C1241,Tandoori Treats,South Indian,2026-02-21,14:31:00,33,1226,40,4,Hyderabad,UPI,Kiran
+FD10117,C1017,Green Bowl,Burgers,2026-01-04,12:16:00,47,165,25,5,Hyderabad,Debit Card,Arjun
+FD10118,C1203,Green Bowl,Pizza,2026-01-13,20:29:00,13,1045,50,5,Pune,Debit Card,Rahul
+FD10119,C1134,Pasta House,Healthy,2026-01-23,13:27:00,15,593,20,5,Pune,UPI,Kiran
+FD10120,C1180,Pizza Hub,Burgers,2026-01-11,21:31:00,43,785,20,5,Hyderabad,UPI,Vikram
+FD10121,C1024,Spice Garden,Indian,2026-02-09,19:23:00,36,458,25,4,Mumbai,Credit Card,Sneha
+FD10122,C1217,Green Bowl,Pizza,2026-03-02,09:32:00,38,591,40,5,Hyderabad,Cash,Rahul
+FD10123,C1002,Pizza Hub,Pizza,2026-02-28,08:49:00,22,542,35,5,Pune,UPI,Sneha
+FD10124,C1226,Pizza Hub,South Indian,2026-02-12,10:26:00,35,184,30,5,Mumbai,UPI,Amit
+FD10125,C1164,Spice Garden,Pizza,2026-03-18,18:21:00,55,1121,35,3,Hyderabad,UPI,Neha
+FD10126,C1084,Royal Biryani,South Indian,2026-02-20,20:07:00,43,303,35,5,Hyderabad,Cash,Neha
+FD10127,C1001,Pizza Hub,Burgers,2026-01-08,14:21:00,37,601,35,5,Hyderabad,UPI,Neha
+FD10128,C1152,Spice Garden,Chinese,2026-03-10,20:07:00,31,367,35,5,Hyderabad,UPI,Vikram
+FD10129,C1021,Spice Garden,Indian,2026-02-21,10:10:00,31,325,20,4,Pune,UPI,Sneha
+FD10130,C1152,Burger Point,Desserts,2026-02-27,20:57:00,14,597,25,4,Hyderabad,UPI,Neha
+FD10131,C1193,Dosa Corner,Burgers,2026-02-20,21:05:00,38,1296,35,5,Hyderabad,UPI,Arjun
+FD10132,C1066,Pizza Hub,Pizza,2026-02-19,20:28:00,43,1328,20,4,Bengaluru,Cash,Amit
+FD10133,C1059,Royal Biryani,Indian,2026-01-09,19:50:00,19,608,30,5,Bengaluru,Cash,Priya
+FD10134,C1055,Royal Biryani,Pizza,2026-02-20,20:57:00,28,766,20,5,Hyderabad,UPI,Kiran
+FD10135,C1056,Pizza Hub,Pizza,2026-03-13,10:08:00,23,1381,40,5,Hyderabad,UPI,Arjun
+FD10136,C1028,Tandoori Treats,Chinese,2026-01-28,13:09:00,25,420,20,5,Pune,Debit Card,Kiran
+FD10137,C1062,Royal Biryani,Desserts,2026-02-24,12:22:00,36,1329,20,5,Bengaluru,UPI,Rahul
+FD10138,C1164,Green Bowl,Healthy,2026-01-03,17:33:00,14,255,35,5,Nagpur,UPI,Priya
+FD10139,C1075,Spice Garden,Burgers,2026-02-01,19:57:00,41,409,25,5,Hyderabad,UPI,Rahul
+FD10140,C1195,Spice Garden,Burgers,2026-02-09,18:12:00,43,553,30,4,Hyderabad,Debit Card,Arjun
+FD10141,C1204,Pasta House,South Indian,2026-03-30,20:09:00,32,167,25,5,Pune,Credit Card,Vikram
+FD10142,C1190,Tandoori Treats,South Indian,2026-01-20,12:15:00,12,1164,25,5,Bengaluru,Debit Card,Rahul
+FD10143,C1134,Dosa Corner,Pizza,2026-01-25,19:52:00,25,1214,40,5,Bengaluru,Cash,Amit
+FD10144,C1079,Dosa Corner,Desserts,2026-02-06,13:01:00,47,610,40,5,Hyderabad,UPI,Neha
+FD10145,C1232,Spice Garden,Pizza,2026-03-31,15:22:00,12,1190,25,5,Mumbai,UPI,Arjun
+FD10146,C1051,Tandoori Treats,South Indian,2026-03-18,19:07:00,32,1108,40,5,Hyderabad,UPI,Kiran
+FD10147,C1116,Burger Point,Desserts,2026-01-04,23:09:00,23,1145,40,5,Mumbai,Cash,Kiran
+FD10148,C1113,Tandoori Treats,Chinese,2026-01-22,18:55:00,43,1147,35,5,Bengaluru,Cash,Arjun
+FD10149,C1186,Spice Garden,Indian,2026-03-15,10:00:00,28,854,35,5,Pune,UPI,Arjun
+FD10150,C1136,Pizza Hub,Healthy,2026-01-06,18:19:00,39,261,50,3,Hyderabad,Debit Card,Arjun
+FD10151,C1199,Royal Biryani,Indian,2026-03-19,10:54:00,41,1302,30,5,Mumbai,UPI,Kiran
+FD10152,C1229,Tandoori Treats,Chinese,2026-01-26,21:36:00,53,899,30,3,Pune,UPI,Priya
+FD10153,C1097,Royal Biryani,Pizza,2026-03-24,19:04:00,33,1273,35,5,Nagpur,UPI,Arjun
+FD10154,C1218,Pizza Hub,Chinese,2026-01-27,13:27:00,39,1347,50,5,Pune,Debit Card,Arjun
+FD10155,C1042,Pizza Hub,South Indian,2026-02-09,11:58:00,20,359,40,5,Bengaluru,Debit Card,Amit
+FD10156,C1229,Pasta House,Indian,2026-03-01,13:24:00,47,634,20,4,Hyderabad,Cash,Neha
+FD10157,C1044,Burger Point,Pizza,2026-01-12,23:31:00,27,366,30,5,Hyderabad,Wallet,Sneha
+FD10158,C1212,Burger Point,Healthy,2026-02-20,17:31:00,29,185,40,5,Hyderabad,Debit Card,Rahul
+FD10159,C1097,Green Bowl,Pizza,2026-02-15,20:39:00,35,1357,25,4,Hyderabad,Debit Card,Rahul
+FD10160,C1241,Burger Point,Indian,2026-03-12,18:11:00,19,1301,50,5,Hyderabad,Debit Card,Amit
+FD10161,C1032,Green Bowl,Indian,2026-03-31,18:50:00,37,1312,40,5,Mumbai,UPI,Kiran
+FD10162,C1116,Burger Point,Pizza,2026-03-01,12:59:00,45,1251,50,4,Hyderabad,Credit Card,Arjun
+FD10163,C1225,Tandoori Treats,Healthy,2026-02-06,22:08:00,38,950,20,4,Hyderabad,Cash,Amit
+FD10164,C1011,Dosa Corner,Healthy,2026-02-06,15:49:00,19,788,35,5,Hyderabad,Credit Card,Neha
+FD10165,C1066,Dosa Corner,Indian,2026-02-07,18:49:00,34,1389,35,5,Hyderabad,UPI,Neha
+FD10166,C1020,Green Bowl,Burgers,2026-03-15,19:44:00,42,826,35,5,Bengaluru,Credit Card,Vikram
+FD10167,C1080,Burger Point,Pizza,2026-01-29,19:22:00,16,942,50,5,Bengaluru,Wallet,Vikram
+FD10168,C1097,Royal Biryani,Pizza,2026-01-16,22:28:00,24,391,30,5,Hyderabad,UPI,Kiran
+FD10169,C1154,Tandoori Treats,Chinese,2026-01-31,12:50:00,44,1075,35,4,Nagpur,Wallet,Vikram
+FD10170,C1064,Green Bowl,Pizza,2026-01-03,17:09:00,38,1168,40,5,Nagpur,UPI,Neha
+FD10171,C1039,Royal Biryani,Burgers,2026-01-10,16:49:00,39,988,40,4,Bengaluru,UPI,Vikram
+FD10172,C1042,Royal Biryani,Desserts,2026-01-09,17:55:00,54,758,40,5,Pune,UPI,Priya
+FD10173,C1234,Royal Biryani,Burgers,2026-03-11,12:40:00,40,373,30,5,Hyderabad,Credit Card,Kiran
+FD10174,C1238,Royal Biryani,Healthy,2026-03-07,12:20:00,42,163,50,4,Pune,Cash,Priya
+FD10175,C1055,Pizza Hub,Indian,2026-03-04,15:33:00,62,922,20,4,Bengaluru,UPI,Arjun
+FD10176,C1048,Green Bowl,Indian,2026-02-11,15:03:00,33,994,30,4,Nagpur,Cash,Vikram
+FD10177,C1013,Green Bowl,Indian,2026-03-06,17:55:00,27,1108,35,4,Pune,UPI,Neha
+FD10178,C1239,Spice Garden,Chinese,2026-01-15,18:20:00,39,1336,20,5,Hyderabad,UPI,Arjun
+FD10179,C1176,Dosa Corner,South Indian,2026-03-23,18:03:00,39,756,30,4,Nagpur,Debit Card,Neha
+FD10180,C1190,Royal Biryani,Indian,2026-02-15,16:47:00,30,1181,35,4,Bengaluru,Credit Card,Vikram
+FD10181,C1072,Spice Garden,Indian,2026-03-26,16:39:00,25,1036,35,5,Pune,Credit Card,Vikram
+FD10182,C1160,Tandoori Treats,Pizza,2026-01-14,14:37:00,58,474,20,3,Mumbai,Cash,Vikram
+FD10183,C1014,Royal Biryani,Healthy,2026-02-14,18:03:00,38,1201,25,4,Pune,Wallet,Sneha
+FD10184,C1169,Royal Biryani,Healthy,2026-03-04,15:45:00,28,188,25,5,Pune,UPI,Neha
+FD10185,C1144,Burger Point,Chinese,2026-02-14,09:38:00,44,886,35,4,Mumbai,UPI,Kiran
+FD10186,C1082,Dosa Corner,South Indian,2026-02-10,16:47:00,34,1323,25,5,Nagpur,UPI,Neha
+FD10187,C1177,Burger Point,Pizza,2026-01-15,17:49:00,32,963,35,5,Bengaluru,Cash,Arjun
+FD10188,C1161,Green Bowl,Healthy,2026-02-04,14:12:00,41,1319,40,5,Pune,Cash,Arjun
+FD10189,C1109,Spice Garden,Burgers,2026-01-22,18:12:00,22,191,40,4,Pune,Credit Card,Sneha
+FD10190,C1046,Royal Biryani,Pizza,2026-01-28,18:55:00,39,801,25,4,Pune,UPI,Amit
+FD10191,C1005,Royal Biryani,South Indian,2026-03-03,19:31:00,54,1119,50,4,Hyderabad,UPI,Sneha
+FD10192,C1234,Green Bowl,Indian,2026-02-26,19:26:00,40,942,20,4,Hyderabad,Cash,Arjun
+FD10193,C1070,Green Bowl,Chinese,2026-02-24,19:17:00,31,1247,20,5,Hyderabad,Wallet,Arjun
+FD10194,C1075,Tandoori Treats,Chinese,2026-02-02,15:38:00,30,712,20,4,Pune,UPI,Vikram
+FD10195,C1170,Royal Biryani,South Indian,2026-03-28,20:45:00,31,993,25,5,Hyderabad,UPI,Arjun
+FD10196,C1063,Pizza Hub,Burgers,2026-01-08,18:00:00,32,657,50,5,Pune,UPI,Amit
+FD10197,C1093,Pasta House,Pizza,2026-01-31,17:33:00,31,1236,25,5,Nagpur,UPI,Neha
+FD10198,C1177,Royal Biryani,South Indian,2026-01-11,18:59:00,44,272,40,4,Hyderabad,UPI,Neha
+FD10199,C1148,Pasta House,Chinese,2026-01-31,16:16:00,18,445,30,5,Mumbai,UPI,Vikram
+FD10200,C1164,Pasta House,Burgers,2026-03-28,17:16:00,44,243,20,4,Bengaluru,Cash,Neha
+FD10201,C1001,Dosa Corner,Chinese,2026-02-02,19:52:00,31,1018,30,5,Mumbai,UPI,Priya
+FD10202,C1112,Royal Biryani,Pizza,2026-03-23,21:03:00,39,417,20,5,Hyderabad,UPI,Vikram
+FD10203,C1118,Royal Biryani,Healthy,2026-02-14,21:23:00,24,525,30,5,Pune,UPI,Vikram
+FD10204,C1158,Spice Garden,South Indian,2026-03-04,17:27:00,48,1190,35,4,Mumbai,Debit Card,Arjun
+FD10205,C1037,Green Bowl,Pizza,2026-02-11,18:47:00,47,581,35,4,Mumbai,UPI,Rahul
+FD10206,C1039,Tandoori Treats,Burgers,2026-01-24,20:07:00,45,306,25,5,Hyderabad,UPI,Sneha
+FD10207,C1190,Green Bowl,Desserts,2026-03-10,15:26:00,20,146,40,5,Pune,UPI,Priya
+FD10208,C1168,Dosa Corner,Chinese,2026-03-29,20:09:00,43,410,35,4,Mumbai,Cash,Rahul
+FD10209,C1202,Spice Garden,South Indian,2026-01-24,17:47:00,39,1290,25,5,Hyderabad,Debit Card,Sneha
+FD10210,C1067,Burger Point,Pizza,2026-03-12,12:37:00,19,822,30,5,Mumbai,UPI,Sneha
+FD10211,C1249,Green Bowl,Desserts,2026-01-24,11:29:00,35,1393,20,4,Hyderabad,UPI,Sneha
+FD10212,C1068,Burger Point,Indian,2026-03-06,20:23:00,39,395,50,5,Pune,UPI,Priya
+FD10213,C1162,Spice Garden,Burgers,2026-03-13,10:09:00,41,569,40,4,Nagpur,Cash,Vikram
+FD10214,C1040,Spice Garden,Burgers,2026-02-10,15:55:00,37,328,25,5,Hyderabad,Wallet,Neha
+FD10215,C1229,Tandoori Treats,Chinese,2026-03-08,15:38:00,38,629,40,5,Mumbai,UPI,Sneha
+FD10216,C1083,Burger Point,South Indian,2026-01-25,13:19:00,50,841,40,5,Pune,UPI,Arjun
+FD10217,C1200,Spice Garden,Chinese,2026-01-08,15:24:00,47,1154,35,5,Hyderabad,Credit Card,Priya
+FD10218,C1082,Spice Garden,Healthy,2026-01-09,19:43:00,12,591,20,5,Bengaluru,Credit Card,Neha
+FD10219,C1197,Burger Point,Pizza,2026-02-10,08:43:00,32,1107,50,5,Pune,UPI,Amit
+FD10220,C1113,Spice Garden,Burgers,2026-03-23,20:27:00,33,921,50,5,Hyderabad,UPI,Rahul
+FD10221,C1015,Royal Biryani,Burgers,2026-01-12,20:18:00,17,493,50,5,Bengaluru,UPI,Priya
+FD10222,C1047,Tandoori Treats,Indian,2026-02-11,16:39:00,36,1287,50,5,Nagpur,Credit Card,Sneha
+FD10223,C1170,Pizza Hub,Burgers,2026-03-05,12:39:00,47,675,50,5,Mumbai,Credit Card,Priya
+FD10224,C1048,Royal Biryani,South Indian,2026-01-19,18:35:00,24,313,40,5,Hyderabad,Credit Card,Rahul
+FD10225,C1068,Spice Garden,Chinese,2026-03-06,12:04:00,38,1352,20,4,Hyderabad,Debit Card,Priya
+FD10226,C1135,Pizza Hub,Chinese,2026-01-28,16:28:00,26,1289,30,4,Mumbai,UPI,Neha
+FD10227,C1063,Dosa Corner,Pizza,2026-03-14,22:36:00,28,183,25,5,Hyderabad,UPI,Neha
+FD10228,C1032,Green Bowl,Burgers,2026-02-22,23:57:00,50,1275,25,5,Hyderabad,UPI,Rahul
+FD10229,C1156,Dosa Corner,Indian,2026-02-19,20:31:00,30,1332,40,5,Nagpur,Debit Card,Sneha
+FD10230,C1172,Pizza Hub,Pizza,2026-01-16,15:20:00,40,1181,40,5,Hyderabad,Cash,Vikram
+FD10231,C1183,Pizza Hub,Burgers,2026-02-11,19:33:00,16,446,35,5,Hyderabad,UPI,Vikram
+FD10232,C1235,Burger Point,Pizza,2026-03-19,19:10:00,54,928,40,4,Hyderabad,UPI,Arjun
+FD10233,C1031,Burger Point,Indian,2026-01-02,16:05:00,41,808,20,5,Pune,Credit Card,Priya
+FD10234,C1106,Pasta House,Chinese,2026-03-10,19:40:00,33,913,25,5,Mumbai,Credit Card,Neha
+FD10235,C1058,Spice Garden,Burgers,2026-02-14,08:59:00,41,909,50,4,Bengaluru,Credit Card,Kiran
+FD10236,C1225,Dosa Corner,Pizza,2026-03-06,13:50:00,21,938,30,5,Hyderabad,UPI,Sneha
+FD10237,C1134,Dosa Corner,Indian,2026-03-01,18:35:00,47,777,35,4,Hyderabad,Debit Card,Arjun
+FD10238,C1024,Green Bowl,Burgers,2026-02-08,13:02:00,32,1003,30,5,Mumbai,Credit Card,Sneha
+FD10239,C1173,Pizza Hub,Burgers,2026-01-28,13:59:00,33,794,25,5,Pune,Cash,Sneha
+FD10240,C1010,Green Bowl,Burgers,2026-02-26,20:26:00,30,141,40,5,Pune,Cash,Neha
+FD10241,C1068,Pizza Hub,Healthy,2026-01-13,23:17:00,29,165,40,4,Bengaluru,Debit Card,Vikram
+FD10242,C1180,Tandoori Treats,Indian,2026-02-22,18:53:00,42,1346,40,5,Mumbai,Wallet,Vikram
+FD10243,C1126,Green Bowl,South Indian,2026-01-09,20:44:00,38,1283,30,5,Pune,Cash,Rahul
+FD10244,C1190,Dosa Corner,Indian,2026-02-28,23:44:00,42,869,35,4,Bengaluru,UPI,Amit
+FD10245,C1142,Royal Biryani,Burgers,2026-02-26,12:16:00,35,343,50,5,Hyderabad,UPI,Kiran
+FD10246,C1210,Green Bowl,Indian,2026-01-08,17:59:00,40,1120,35,5,Bengaluru,Debit Card,Arjun
+FD10247,C1140,Royal Biryani,Burgers,2026-03-10,16:27:00,31,303,30,4,Mumbai,Cash,Kiran
+FD10248,C1014,Green Bowl,Pizza,2026-02-07,11:31:00,57,602,25,5,Mumbai,UPI,Vikram
+FD10249,C1017,Dosa Corner,South Indian,2026-03-12,19:45:00,19,542,35,5,Bengaluru,UPI,Kiran
+FD10250,C1194,Spice Garden,Pizza,2026-01-04,17:39:00,48,135,30,4,Mumbai,Debit Card,Priya
+FD10251,C1009,Pasta House,Healthy,2026-01-17,17:10:00,49,1152,35,5,Pune,Debit Card,Amit
+FD10252,C1094,Tandoori Treats,Indian,2026-02-14,12:18:00,26,772,20,5,Hyderabad,Wallet,Rahul
+FD10253,C1004,Dosa Corner,Indian,2026-01-17,13:21:00,57,524,25,4,Mumbai,UPI,Sneha
+FD10254,C1075,Burger Point,Pizza,2026-01-30,21:56:00,45,769,40,4,Mumbai,Credit Card,Priya
+FD10255,C1148,Tandoori Treats,Burgers,2026-03-01,10:42:00,45,120,30,5,Hyderabad,Debit Card,Kiran
+FD10256,C1043,Pizza Hub,Burgers,2026-01-14,14:21:00,35,679,30,5,Nagpur,UPI,Sneha
+FD10257,C1116,Tandoori Treats,Desserts,2026-03-02,15:44:00,33,785,35,5,Mumbai,UPI,Vikram
+FD10258,C1249,Spice Garden,Chinese,2026-01-10,17:44:00,33,554,30,4,Pune,Wallet,Sneha
+FD10259,C1017,Pizza Hub,Desserts,2026-01-16,18:23:00,39,1182,40,5,Hyderabad,UPI,Neha
+FD10260,C1015,Burger Point,Pizza,2026-02-22,17:24:00,49,439,25,4,Pune,Cash,Vikram
+FD10261,C1067,Pizza Hub,Chinese,2026-03-13,11:53:00,37,296,40,4,Hyderabad,Cash,Rahul
+FD10262,C1206,Burger Point,Burgers,2026-01-16,14:33:00,26,795,25,4,Hyderabad,Credit Card,Priya
+FD10263,C1101,Tandoori Treats,Healthy,2026-01-27,20:08:00,43,1255,30,5,Pune,UPI,Amit
+FD10264,C1159,Pizza Hub,Desserts,2026-03-25,18:43:00,44,600,35,3,Hyderabad,Credit Card,Kiran
+FD10265,C1008,Royal Biryani,Healthy,2026-03-31,19:35:00,42,179,50,5,Hyderabad,UPI,Neha
+FD10266,C1183,Spice Garden,South Indian,2026-02-22,19:30:00,42,1361,25,4,Mumbai,Debit Card,Kiran
+FD10267,C1016,Tandoori Treats,Chinese,2026-02-10,19:43:00,32,688,35,5,Hyderabad,UPI,Kiran
+FD10268,C1177,Tandoori Treats,Indian,2026-02-01,10:54:00,26,341,20,5,Bengaluru,Credit Card,Rahul
+FD10269,C1036,Burger Point,Chinese,2026-02-25,16:19:00,26,907,20,5,Bengaluru,Credit Card,Neha
+FD10270,C1214,Royal Biryani,Burgers,2026-02-23,18:25:00,19,529,40,5,Mumbai,UPI,Amit
+FD10271,C1074,Dosa Corner,South Indian,2026-01-27,15:11:00,37,1320,40,5,Bengaluru,UPI,Kiran
+FD10272,C1045,Tandoori Treats,South Indian,2026-01-03,20:38:00,34,496,30,5,Bengaluru,Credit Card,Arjun
+FD10273,C1084,Burger Point,Indian,2026-01-14,17:24:00,31,824,35,5,Hyderabad,UPI,Neha
+FD10274,C1000,Burger Point,Indian,2026-03-28,19:20:00,12,815,30,5,Nagpur,UPI,Kiran
+FD10275,C1041,Tandoori Treats,Indian,2026-02-07,20:41:00,23,430,25,5,Hyderabad,UPI,Arjun
+FD10276,C1149,Pizza Hub,Burgers,2026-02-13,17:24:00,46,759,30,5,Mumbai,Wallet,Arjun
+FD10277,C1075,Tandoori Treats,Indian,2026-02-12,21:27:00,28,259,25,5,Pune,Cash,Amit
+FD10278,C1088,Pizza Hub,Chinese,2026-03-12,18:26:00,39,943,40,5,Hyderabad,UPI,Amit
+FD10279,C1201,Tandoori Treats,Burgers,2026-01-06,20:15:00,21,1090,30,5,Hyderabad,Wallet,Kiran
+FD10280,C1030,Spice Garden,South Indian,2026-01-08,16:07:00,49,1336,25,4,Bengaluru,UPI,Sneha
+FD10281,C1098,Spice Garden,Pizza,2026-01-25,17:49:00,34,536,35,4,Hyderabad,UPI,Priya
+FD10282,C1046,Pasta House,Burgers,2026-02-13,18:05:00,38,485,40,4,Hyderabad,UPI,Amit
+FD10283,C1120,Dosa Corner,Indian,2026-03-02,11:19:00,58,822,25,4,Hyderabad,UPI,Vikram
+FD10284,C1082,Dosa Corner,South Indian,2026-02-14,16:40:00,50,1006,50,5,Pune,UPI,Arjun
+FD10285,C1011,Pasta House,Indian,2026-02-09,21:07:00,32,1390,30,5,Bengaluru,Credit Card,Arjun
+FD10286,C1017,Burger Point,Indian,2026-03-26,18:39:00,29,152,35,4,Nagpur,UPI,Vikram
+FD10287,C1213,Pizza Hub,Indian,2026-01-15,13:43:00,32,425,50,5,Pune,Credit Card,Neha
+FD10288,C1014,Spice Garden,South Indian,2026-02-21,15:39:00,40,455,30,4,Hyderabad,UPI,Vikram
+FD10289,C1195,Green Bowl,Indian,2026-02-18,13:18:00,34,446,25,5,Hyderabad,UPI,Priya
+FD10290,C1229,Pizza Hub,Healthy,2026-02-12,09:01:00,31,713,40,5,Pune,UPI,Vikram
+FD10291,C1116,Dosa Corner,Chinese,2026-03-14,21:53:00,50,1237,20,5,Nagpur,Cash,Kiran
+FD10292,C1078,Spice Garden,Chinese,2026-01-25,17:19:00,34,159,30,5,Nagpur,Credit Card,Sneha
+FD10293,C1194,Spice Garden,Indian,2026-03-27,15:48:00,58,1164,50,4,Pune,UPI,Priya
+FD10294,C1245,Pizza Hub,Indian,2026-01-30,18:11:00,36,910,30,4,Mumbai,UPI,Vikram
+FD10295,C1030,Pizza Hub,Burgers,2026-02-19,08:09:00,53,907,40,4,Pune,UPI,Vikram
+FD10296,C1241,Pizza Hub,Indian,2026-02-16,15:46:00,39,988,35,4,Mumbai,Debit Card,Amit
+FD10297,C1235,Royal Biryani,Chinese,2026-03-18,19:56:00,45,267,25,4,Mumbai,UPI,Sneha
+FD10298,C1035,Pizza Hub,Pizza,2026-02-09,18:51:00,28,1075,25,5,Mumbai,Credit Card,Neha
+FD10299,C1013,Royal Biryani,Burgers,2026-01-26,23:45:00,26,437,35,5,Mumbai,UPI,Neha
+FD10300,C1178,Dosa Corner,Indian,2026-01-02,18:14:00,40,781,20,5,Bengaluru,UPI,Neha
+FD10301,C1019,Royal Biryani,Burgers,2026-02-02,17:54:00,45,986,30,4,Pune,Credit Card,Kiran
+FD10302,C1150,Royal Biryani,Indian,2026-03-16,19:40:00,35,893,30,5,Hyderabad,UPI,Neha
+FD10303,C1016,Burger Point,Chinese,2026-01-01,21:10:00,22,533,50,5,Hyderabad,UPI,Vikram
+FD10304,C1172,Spice Garden,Indian,2026-03-22,19:07:00,21,626,20,5,Mumbai,Wallet,Sneha
+FD10305,C1057,Pizza Hub,Desserts,2026-02-18,22:52:00,21,729,50,5,Mumbai,UPI,Sneha
+FD10306,C1024,Pasta House,Chinese,2026-01-13,20:16:00,17,172,30,5,Mumbai,UPI,Arjun
+FD10307,C1016,Royal Biryani,Indian,2026-01-28,20:45:00,36,1049,35,5,Nagpur,UPI,Priya
+FD10308,C1047,Pizza Hub,Indian,2026-02-19,12:08:00,46,247,35,4,Hyderabad,Cash,Neha
+FD10309,C1135,Burger Point,Pizza,2026-01-29,19:16:00,35,706,25,4,Mumbai,Credit Card,Amit
+FD10310,C1019,Tandoori Treats,Indian,2026-01-10,17:17:00,12,958,50,5,Nagpur,UPI,Rahul
+FD10311,C1200,Royal Biryani,Indian,2026-03-01,18:16:00,33,222,25,5,Pune,Wallet,Rahul
+FD10312,C1151,Green Bowl,South Indian,2026-03-02,19:40:00,33,1394,20,4,Pune,Cash,Rahul
+FD10313,C1074,Dosa Corner,Healthy,2026-01-11,22:54:00,56,602,40,4,Hyderabad,Wallet,Vikram
+FD10314,C1246,Royal Biryani,Indian,2026-01-26,23:54:00,20,140,35,5,Pune,Debit Card,Neha
+FD10315,C1164,Royal Biryani,Burgers,2026-01-22,15:44:00,31,963,50,4,Nagpur,Wallet,Vikram
+FD10316,C1167,Spice Garden,Pizza,2026-03-01,19:12:00,52,833,30,4,Bengaluru,Cash,Sneha
+FD10317,C1043,Spice Garden,Desserts,2026-03-07,19:57:00,39,939,20,5,Mumbai,UPI,Vikram
+FD10318,C1177,Pasta House,Indian,2026-03-07,16:32:00,41,1081,20,5,Hyderabad,UPI,Amit
+FD10319,C1139,Royal Biryani,Chinese,2026-03-26,12:32:00,36,728,30,4,Mumbai,Cash,Priya
+FD10320,C1246,Burger Point,Chinese,2026-03-11,10:42:00,38,1178,25,5,Nagpur,UPI,Rahul
+FD10321,C1119,Green Bowl,Indian,2026-01-29,20:46:00,43,593,50,5,Pune,Credit Card,Amit
+FD10322,C1169,Spice Garden,Indian,2026-01-10,17:57:00,27,817,20,5,Bengaluru,UPI,Rahul
+FD10323,C1085,Tandoori Treats,Pizza,2026-02-25,23:34:00,44,322,50,4,Hyderabad,Debit Card,Amit
+FD10324,C1010,Pizza Hub,South Indian,2026-03-24,17:36:00,21,913,25,5,Hyderabad,UPI,Priya
+FD10325,C1031,Tandoori Treats,Burgers,2026-03-29,23:44:00,38,454,20,4,Hyderabad,Wallet,Vikram
+FD10326,C1216,Green Bowl,Healthy,2026-01-21,16:15:00,37,1011,25,5,Hyderabad,UPI,Vikram
+FD10327,C1184,Pizza Hub,Chinese,2026-01-22,20:18:00,29,1145,20,5,Bengaluru,UPI,Priya
+FD10328,C1091,Spice Garden,South Indian,2026-01-04,11:37:00,35,1219,30,5,Pune,Debit Card,Rahul
+FD10329,C1174,Tandoori Treats,Burgers,2026-01-13,18:03:00,29,1309,25,5,Hyderabad,Debit Card,Amit
+FD10330,C1001,Spice Garden,Burgers,2026-02-19,20:19:00,24,276,35,5,Pune,Credit Card,Neha
+FD10331,C1009,Spice Garden,Chinese,2026-02-19,21:43:00,31,296,35,5,Pune,Wallet,Kiran
+FD10332,C1126,Royal Biryani,Pizza,2026-02-03,20:58:00,24,1305,20,5,Hyderabad,UPI,Sneha
+FD10333,C1156,Burger Point,South Indian,2026-01-28,09:31:00,38,607,20,5,Hyderabad,Debit Card,Rahul
+FD10334,C1234,Burger Point,Indian,2026-03-16,16:23:00,23,153,20,5,Mumbai,UPI,Sneha
+FD10335,C1189,Pizza Hub,Indian,2026-02-11,10:26:00,42,487,25,4,Hyderabad,Cash,Rahul
+FD10336,C1064,Dosa Corner,South Indian,2026-03-14,11:41:00,23,1190,20,5,Nagpur,UPI,Rahul
+FD10337,C1203,Pizza Hub,Pizza,2026-03-28,19:32:00,29,574,25,5,Hyderabad,UPI,Priya
+FD10338,C1122,Pizza Hub,Indian,2026-01-29,19:01:00,29,218,35,4,Nagpur,Cash,Arjun
+FD10339,C1206,Pizza Hub,Indian,2026-01-19,20:32:00,48,1044,25,4,Nagpur,Credit Card,Neha
+FD10340,C1043,Pizza Hub,Burgers,2026-03-27,20:24:00,38,369,25,5,Hyderabad,UPI,Kiran
+FD10341,C1006,Pizza Hub,South Indian,2026-02-27,19:42:00,33,571,30,5,Hyderabad,Wallet,Sneha
+FD10342,C1014,Spice Garden,Indian,2026-01-27,20:52:00,40,124,35,4,Bengaluru,Cash,Priya
+FD10343,C1247,Spice Garden,Indian,2026-02-25,10:57:00,14,890,25,5,Pune,UPI,Priya
+FD10344,C1020,Burger Point,Burgers,2026-02-16,14:36:00,35,689,25,4,Mumbai,Cash,Amit
+FD10345,C1234,Dosa Corner,Desserts,2026-03-23,18:21:00,55,1229,30,4,Hyderabad,UPI,Priya
+FD10346,C1181,Spice Garden,Pizza,2026-01-24,20:26:00,36,547,20,5,Hyderabad,UPI,Sneha
+FD10347,C1036,Pizza Hub,Desserts,2026-03-31,08:10:00,36,381,30,5,Mumbai,Credit Card,Priya
+FD10348,C1216,Dosa Corner,South Indian,2026-03-26,17:56:00,40,332,50,5,Bengaluru,UPI,Rahul
+FD10349,C1036,Dosa Corner,Pizza,2026-01-17,19:50:00,44,376,30,5,Hyderabad,UPI,Neha
+FD10350,C1035,Royal Biryani,South Indian,2026-01-15,09:51:00,15,697,20,5,Nagpur,Credit Card,Arjun
+FD10351,C1143,Pizza Hub,Chinese,2026-02-17,16:19:00,18,231,40,5,Mumbai,UPI,Kiran
+FD10352,C1072,Burger Point,Burgers,2026-01-05,21:19:00,37,635,20,5,Hyderabad,Debit Card,Amit
+FD10353,C1072,Pizza Hub,Pizza,2026-01-27,19:51:00,28,1213,25,5,Hyderabad,Credit Card,Amit
+FD10354,C1048,Spice Garden,South Indian,2026-02-09,14:32:00,48,1102,20,4,Hyderabad,UPI,Kiran
+FD10355,C1151,Burger Point,Chinese,2026-03-29,20:42:00,32,935,50,5,Pune,Cash,Arjun
+FD10356,C1006,Green Bowl,Chinese,2026-03-31,16:29:00,16,1263,50,5,Mumbai,UPI,Vikram
+FD10357,C1061,Burger Point,Desserts,2026-01-14,20:26:00,22,1118,35,5,Pune,Cash,Sneha
+FD10358,C1138,Royal Biryani,Burgers,2026-03-22,15:37:00,12,955,35,5,Hyderabad,UPI,Vikram
+FD10359,C1121,Pizza Hub,South Indian,2026-01-09,18:48:00,33,1224,35,4,Mumbai,Wallet,Vikram
+FD10360,C1174,Pizza Hub,South Indian,2026-03-09,16:20:00,33,279,35,5,Mumbai,UPI,Arjun
+FD10361,C1054,Tandoori Treats,Indian,2026-03-18,15:48:00,31,1167,35,5,Mumbai,Credit Card,Vikram
+FD10362,C1161,Dosa Corner,Indian,2026-03-22,21:14:00,46,498,50,5,Mumbai,UPI,Amit
+FD10363,C1189,Pizza Hub,Pizza,2026-01-21,13:24:00,47,1058,40,5,Hyderabad,UPI,Neha
+FD10364,C1097,Green Bowl,South Indian,2026-03-22,11:54:00,33,1289,20,5,Mumbai,UPI,Arjun
+FD10365,C1064,Pizza Hub,Pizza,2026-01-11,16:57:00,14,754,30,5,Pune,Cash,Sneha
+FD10366,C1138,Spice Garden,Chinese,2026-02-16,19:55:00,41,233,50,5,Pune,Wallet,Amit
+FD10367,C1144,Royal Biryani,Indian,2026-02-12,20:18:00,41,593,30,5,Hyderabad,UPI,Rahul
+FD10368,C1023,Spice Garden,Pizza,2026-01-29,23:50:00,38,640,25,5,Mumbai,UPI,Arjun
+FD10369,C1141,Burger Point,Healthy,2026-01-02,15:56:00,45,1319,50,4,Mumbai,UPI,Priya
+FD10370,C1038,Burger Point,Indian,2026-03-11,16:58:00,23,1326,35,5,Pune,UPI,Vikram
+FD10371,C1142,Spice Garden,South Indian,2026-01-31,12:01:00,55,847,35,4,Bengaluru,Debit Card,Kiran
+FD10372,C1232,Spice Garden,Indian,2026-03-01,18:44:00,25,1336,30,5,Bengaluru,Debit Card,Amit
+FD10373,C1134,Pizza Hub,South Indian,2026-02-06,23:59:00,42,678,20,5,Hyderabad,Debit Card,Rahul
+FD10374,C1190,Pasta House,Indian,2026-02-03,19:45:00,18,646,30,5,Mumbai,UPI,Arjun
+FD10375,C1077,Royal Biryani,Desserts,2026-03-21,18:13:00,26,1190,30,5,Pune,UPI,Vikram
+FD10376,C1230,Burger Point,Healthy,2026-01-09,16:45:00,50,974,50,5,Bengaluru,Credit Card,Amit
+FD10377,C1203,Spice Garden,Indian,2026-03-08,21:06:00,32,788,25,5,Hyderabad,UPI,Neha
+FD10378,C1229,Royal Biryani,Indian,2026-03-09,17:28:00,43,704,20,4,Hyderabad,Credit Card,Rahul
+FD10379,C1185,Spice Garden,Indian,2026-02-04,12:37:00,37,1023,30,5,Pune,UPI,Arjun
+FD10380,C1162,Green Bowl,Healthy,2026-01-24,16:27:00,34,1084,50,5,Hyderabad,UPI,Arjun
+FD10381,C1131,Royal Biryani,South Indian,2026-01-01,10:41:00,49,747,30,4,Mumbai,Debit Card,Arjun
+FD10382,C1232,Burger Point,Pizza,2026-03-26,13:14:00,33,160,30,5,Pune,UPI,Priya
+FD10383,C1212,Pizza Hub,Burgers,2026-03-27,08:36:00,17,250,40,5,Hyderabad,Wallet,Sneha
+FD10384,C1104,Spice Garden,Healthy,2026-01-22,17:38:00,27,304,35,5,Mumbai,UPI,Kiran
+FD10385,C1021,Spice Garden,Burgers,2026-01-03,18:38:00,41,711,25,4,Bengaluru,UPI,Vikram
+FD10386,C1000,Burger Point,Chinese,2026-01-12,16:17:00,39,906,50,5,Nagpur,UPI,Neha
+FD10387,C1058,Dosa Corner,Burgers,2026-01-07,17:18:00,19,1148,35,5,Pune,UPI,Rahul
+FD10388,C1015,Pizza Hub,Chinese,2026-03-16,22:15:00,28,417,20,5,Hyderabad,Cash,Vikram
+FD10389,C1052,Green Bowl,Desserts,2026-03-22,19:27:00,29,1126,30,5,Hyderabad,UPI,Vikram
+FD10390,C1027,Royal Biryani,Pizza,2026-01-14,18:35:00,31,972,50,4,Bengaluru,Cash,Sneha
+FD10391,C1245,Spice Garden,Indian,2026-03-09,15:21:00,21,186,30,5,Nagpur,Debit Card,Arjun
+FD10392,C1023,Spice Garden,Indian,2026-01-17,21:24:00,29,569,35,5,Mumbai,UPI,Rahul
+FD10393,C1156,Pizza Hub,Burgers,2026-02-03,14:17:00,28,507,35,5,Bengaluru,UPI,Neha
+FD10394,C1087,Royal Biryani,Pizza,2026-02-23,15:13:00,43,1254,40,4,Hyderabad,UPI,Kiran
+FD10395,C1043,Burger Point,Desserts,2026-03-06,21:39:00,43,1299,50,5,Mumbai,Credit Card,Vikram
+FD10396,C1175,Royal Biryani,Healthy,2026-03-20,18:48:00,34,1168,20,4,Hyderabad,Cash,Amit
+FD10397,C1242,Dosa Corner,Burgers,2026-01-05,19:17:00,31,795,35,5,Hyderabad,UPI,Vikram
+FD10398,C1197,Royal Biryani,Chinese,2026-01-18,18:51:00,36,750,35,4,Pune,Cash,Vikram
+FD10399,C1243,Pasta House,Pizza,2026-01-26,19:34:00,27,518,20,5,Pune,UPI,Vikram
+FD10400,C1147,Royal Biryani,South Indian,2026-01-28,15:10:00,24,1109,40,5,Bengaluru,UPI,Sneha
+FD10401,C1168,Dosa Corner,Indian,2026-03-31,14:21:00,26,230,20,5,Pune,UPI,Neha
+FD10402,C1036,Tandoori Treats,Healthy,2026-03-11,15:00:00,29,467,30,5,Nagpur,Wallet,Sneha
+FD10403,C1213,Royal Biryani,Desserts,2026-01-29,12:02:00,23,293,25,5,Nagpur,UPI,Vikram
+FD10404,C1186,Tandoori Treats,Chinese,2026-03-29,21:20:00,37,752,20,4,Mumbai,UPI,Vikram
+FD10405,C1063,Dosa Corner,South Indian,2026-02-14,15:27:00,42,503,40,4,Bengaluru,UPI,Neha
+FD10406,C1088,Burger Point,Pizza,2026-02-15,18:47:00,19,372,25,5,Pune,Cash,Arjun
+FD10407,C1152,Royal Biryani,South Indian,2026-02-09,20:08:00,35,601,25,4,Pune,UPI,Kiran
+FD10408,C1003,Green Bowl,Burgers,2026-01-13,20:50:00,33,1221,50,4,Hyderabad,UPI,Arjun
+FD10409,C1204,Dosa Corner,Healthy,2026-03-26,17:14:00,38,834,50,5,Hyderabad,UPI,Arjun
+FD10410,C1070,Burger Point,Indian,2026-01-02,17:08:00,35,1173,20,4,Bengaluru,Credit Card,Arjun
+FD10411,C1018,Tandoori Treats,Indian,2026-01-16,23:41:00,20,1289,25,5,Pune,UPI,Rahul
+FD10412,C1082,Tandoori Treats,Burgers,2026-01-21,19:46:00,22,1274,40,5,Pune,Debit Card,Sneha
+FD10413,C1208,Pasta House,Indian,2026-01-26,20:36:00,35,569,40,5,Hyderabad,UPI,Vikram
+FD10414,C1068,Pizza Hub,Chinese,2026-01-12,21:06:00,45,1243,50,5,Pune,UPI,Priya
+FD10415,C1134,Royal Biryani,South Indian,2026-01-02,20:06:00,13,1284,35,5,Nagpur,Wallet,Neha
+FD10416,C1202,Royal Biryani,Desserts,2026-03-02,13:23:00,38,1348,20,5,Hyderabad,Debit Card,Amit
+FD10417,C1008,Dosa Corner,Indian,2026-03-29,18:27:00,47,569,50,5,Nagpur,UPI,Rahul
+FD10418,C1189,Dosa Corner,Desserts,2026-01-11,11:59:00,33,412,20,5,Mumbai,Debit Card,Neha
+FD10419,C1072,Green Bowl,Indian,2026-01-27,19:17:00,41,867,20,4,Nagpur,Cash,Arjun
+FD10420,C1173,Green Bowl,Burgers,2026-02-15,22:11:00,28,1312,40,5,Hyderabad,UPI,Sneha
+FD10421,C1047,Spice Garden,South Indian,2026-03-25,17:56:00,34,1272,35,4,Mumbai,Debit Card,Sneha
+FD10422,C1034,Pasta House,Indian,2026-03-04,17:09:00,19,851,20,5,Hyderabad,Credit Card,Vikram
+FD10423,C1197,Pizza Hub,Indian,2026-03-10,09:01:00,12,311,25,5,Pune,UPI,Priya
+FD10424,C1201,Royal Biryani,Indian,2026-02-22,22:25:00,44,660,35,4,Nagpur,Cash,Rahul
+FD10425,C1245,Tandoori Treats,Burgers,2026-02-07,11:24:00,25,1034,25,5,Mumbai,UPI,Vikram
+FD10426,C1169,Burger Point,South Indian,2026-01-18,10:37:00,30,837,40,5,Hyderabad,UPI,Arjun
+FD10427,C1116,Pizza Hub,Indian,2026-03-19,14:52:00,21,562,30,5,Bengaluru,Wallet,Neha
+FD10428,C1048,Spice Garden,Indian,2026-03-14,10:55:00,21,558,35,5,Hyderabad,Cash,Arjun
+FD10429,C1073,Dosa Corner,Burgers,2026-01-03,17:17:00,33,196,30,4,Mumbai,Cash,Neha
+FD10430,C1162,Green Bowl,Indian,2026-03-06,17:58:00,28,489,30,5,Bengaluru,Cash,Kiran
+FD10431,C1086,Spice Garden,Chinese,2026-01-08,15:37:00,39,976,30,5,Mumbai,Cash,Rahul
+FD10432,C1120,Royal Biryani,Desserts,2026-03-08,10:04:00,40,428,40,4,Nagpur,UPI,Amit
+FD10433,C1042,Pizza Hub,Chinese,2026-03-16,12:56:00,38,1391,35,5,Mumbai,Wallet,Amit
+FD10434,C1109,Dosa Corner,South Indian,2026-01-12,16:08:00,37,225,35,5,Nagpur,Cash,Kiran
+FD10435,C1059,Pizza Hub,Burgers,2026-02-09,10:35:00,51,873,35,4,Mumbai,Credit Card,Neha
+FD10436,C1028,Pizza Hub,South Indian,2026-01-12,19:47:00,24,755,25,5,Mumbai,UPI,Rahul
+FD10437,C1032,Spice Garden,Indian,2026-02-21,13:14:00,34,1186,50,5,Hyderabad,UPI,Arjun
+FD10438,C1129,Green Bowl,Indian,2026-03-25,15:16:00,46,1256,35,4,Nagpur,UPI,Sneha
+FD10439,C1091,Burger Point,Healthy,2026-01-08,16:28:00,48,815,40,4,Hyderabad,UPI,Vikram
+FD10440,C1024,Royal Biryani,Indian,2026-02-05,16:53:00,21,926,50,5,Bengaluru,UPI,Rahul
+FD10441,C1128,Burger Point,South Indian,2026-03-29,08:13:00,32,1014,50,5,Hyderabad,Credit Card,Amit
+FD10442,C1041,Pizza Hub,Chinese,2026-01-28,12:39:00,49,786,40,4,Hyderabad,Debit Card,Sneha
+FD10443,C1003,Pizza Hub,Desserts,2026-01-12,20:27:00,40,356,40,4,Bengaluru,UPI,Rahul
+FD10444,C1033,Pizza Hub,Pizza,2026-02-13,08:06:00,37,668,30,5,Hyderabad,UPI,Vikram
+FD10445,C1112,Dosa Corner,Burgers,2026-02-15,17:42:00,33,429,40,5,Pune,Credit Card,Amit
+FD10446,C1238,Spice Garden,Chinese,2026-03-01,17:49:00,31,714,25,5,Nagpur,UPI,Rahul
+FD10447,C1060,Pasta House,Indian,2026-01-29,15:34:00,38,907,40,5,Hyderabad,Wallet,Vikram
+FD10448,C1071,Pizza Hub,Burgers,2026-03-28,17:10:00,32,387,20,5,Hyderabad,UPI,Priya
+FD10449,C1060,Spice Garden,Healthy,2026-02-16,20:09:00,35,439,50,5,Pune,UPI,Neha
+FD10450,C1088,Pizza Hub,Desserts,2026-01-26,20:25:00,36,1173,25,5,Hyderabad,UPI,Neha
+FD10451,C1179,Spice Garden,Chinese,2026-03-28,14:30:00,28,603,35,5,Hyderabad,Wallet,Kiran
+FD10452,C1080,Tandoori Treats,Indian,2026-03-25,15:33:00,40,373,20,5,Hyderabad,UPI,Arjun
+FD10453,C1164,Green Bowl,Burgers,2026-02-14,14:14:00,64,1032,20,4,Pune,Credit Card,Rahul
+FD10454,C1224,Pizza Hub,Healthy,2026-01-03,17:30:00,17,1037,50,5,Hyderabad,UPI,Neha
+FD10455,C1236,Royal Biryani,Indian,2026-02-23,19:17:00,38,1177,50,4,Hyderabad,UPI,Neha
+FD10456,C1140,Royal Biryani,Burgers,2026-02-19,14:41:00,27,1092,25,4,Mumbai,Debit Card,Vikram
+FD10457,C1178,Dosa Corner,Pizza,2026-01-14,15:47:00,41,1389,20,5,Mumbai,UPI,Arjun
+FD10458,C1229,Pasta House,Indian,2026-02-27,22:39:00,35,855,40,4,Hyderabad,UPI,Rahul
+FD10459,C1196,Royal Biryani,Burgers,2026-03-17,10:00:00,43,487,50,5,Hyderabad,Cash,Priya
+FD10460,C1074,Tandoori Treats,Indian,2026-01-10,17:59:00,47,1224,25,4,Bengaluru,Debit Card,Arjun
+FD10461,C1033,Tandoori Treats,Healthy,2026-03-07,19:01:00,37,458,35,4,Mumbai,UPI,Kiran
+FD10462,C1028,Green Bowl,Indian,2026-01-13,12:59:00,46,492,25,5,Pune,UPI,Amit
+FD10463,C1220,Royal Biryani,Chinese,2026-03-09,10:01:00,12,1180,40,5,Pune,Wallet,Priya
+FD10464,C1139,Spice Garden,Indian,2026-02-07,12:30:00,51,1248,30,5,Hyderabad,Credit Card,Sneha
+FD10465,C1074,Royal Biryani,South Indian,2026-01-01,21:06:00,39,554,20,5,Nagpur,Debit Card,Rahul
+FD10466,C1086,Pasta House,Indian,2026-03-28,08:05:00,46,1053,25,5,Bengaluru,Credit Card,Amit
+FD10467,C1070,Spice Garden,Burgers,2026-01-15,13:41:00,23,1300,35,5,Bengaluru,Credit Card,Vikram
+FD10468,C1200,Tandoori Treats,Pizza,2026-02-23,09:43:00,27,1142,40,5,Hyderabad,UPI,Neha
+FD10469,C1153,Dosa Corner,Indian,2026-01-17,12:07:00,36,126,20,4,Hyderabad,UPI,Vikram
+FD10470,C1219,Pizza Hub,Burgers,2026-03-25,18:58:00,35,970,50,5,Hyderabad,Credit Card,Sneha
+FD10471,C1075,Green Bowl,South Indian,2026-03-08,14:19:00,38,337,35,4,Hyderabad,Credit Card,Arjun
+FD10472,C1118,Dosa Corner,South Indian,2026-03-14,18:19:00,46,1203,50,4,Pune,Wallet,Neha
+FD10473,C1030,Pasta House,Pizza,2026-02-08,18:17:00,17,205,50,5,Mumbai,Cash,Kiran
+FD10474,C1242,Spice Garden,Indian,2026-02-12,20:27:00,45,1391,20,4,Hyderabad,UPI,Sneha
+FD10475,C1127,Pizza Hub,Chinese,2026-02-27,08:10:00,35,346,20,4,Bengaluru,Cash,Rahul
+FD10476,C1138,Royal Biryani,Healthy,2026-03-12,20:25:00,33,657,40,5,Hyderabad,Cash,Priya
+FD10477,C1103,Pizza Hub,Indian,2026-03-18,18:12:00,20,419,25,5,Hyderabad,UPI,Vikram
+FD10478,C1067,Pizza Hub,Chinese,2026-01-02,13:03:00,40,1161,20,4,Bengaluru,Credit Card,Priya
+FD10479,C1237,Spice Garden,Burgers,2026-03-01,20:22:00,12,623,30,5,Nagpur,Cash,Arjun
+FD10480,C1122,Spice Garden,Healthy,2026-01-10,20:40:00,41,1073,50,5,Pune,UPI,Amit
+FD10481,C1168,Green Bowl,Pizza,2026-01-26,14:45:00,20,206,40,5,Mumbai,Cash,Vikram
+FD10482,C1009,Royal Biryani,Burgers,2026-03-16,21:21:00,36,699,35,4,Hyderabad,Cash,Priya
+FD10483,C1068,Royal Biryani,Indian,2026-01-23,17:19:00,34,1286,25,4,Hyderabad,Debit Card,Rahul
+FD10484,C1201,Tandoori Treats,Chinese,2026-03-13,18:47:00,47,1306,30,4,Pune,UPI,Neha
+FD10485,C1021,Burger Point,Indian,2026-02-11,23:40:00,33,387,40,5,Pune,Cash,Arjun
+FD10486,C1025,Pizza Hub,Chinese,2026-01-21,16:49:00,28,624,20,5,Mumbai,UPI,Vikram
+FD10487,C1202,Spice Garden,Chinese,2026-01-31,20:54:00,30,643,35,4,Hyderabad,Cash,Amit
+FD10488,C1077,Pizza Hub,Chinese,2026-02-17,15:49:00,48,843,20,4,Mumbai,UPI,Amit
+FD10489,C1068,Pizza Hub,Indian,2026-03-10,20:56:00,40,807,25,5,Nagpur,Debit Card,Priya
+FD10490,C1141,Spice Garden,Pizza,2026-02-24,18:24:00,31,255,25,4,Hyderabad,Debit Card,Neha
+FD10491,C1048,Spice Garden,Burgers,2026-03-25,14:23:00,33,1096,40,5,Hyderabad,Cash,Sneha
+FD10492,C1010,Spice Garden,Healthy,2026-03-20,16:19:00,19,408,50,5,Pune,Cash,Sneha
+FD10493,C1001,Royal Biryani,South Indian,2026-03-09,15:14:00,39,523,20,5,Nagpur,UPI,Arjun
+FD10494,C1019,Royal Biryani,Pizza,2026-02-24,11:44:00,17,1196,40,5,Mumbai,Cash,Amit
+FD10495,C1039,Dosa Corner,South Indian,2026-01-27,09:42:00,43,1002,35,5,Nagpur,UPI,Amit
+FD10496,C1174,Tandoori Treats,Indian,2026-02-07,16:48:00,36,627,50,5,Pune,Credit Card,Rahul
+FD10497,C1074,Green Bowl,Pizza,2026-01-11,08:10:00,59,1287,50,3,Hyderabad,UPI,Kiran
+FD10498,C1017,Spice Garden,Indian,2026-02-03,13:29:00,24,624,20,5,Mumbai,Credit Card,Priya
+FD10499,C1003,Green Bowl,Chinese,2026-03-25,19:13:00,34,843,40,5,Hyderabad,UPI,Rahul
+FD10500,C1119,Spice Garden,Indian,2026-02-08,19:53:00,53,434,35,4,Nagpur,Cash,Sneha
+FD10501,C1210,Burger Point,Pizza,2026-01-11,19:16:00,47,354,20,5,Hyderabad,Cash,Kiran
+FD10502,C1084,Burger Point,Chinese,2026-02-28,15:08:00,28,749,25,5,Hyderabad,UPI,Neha
+FD10503,C1015,Burger Point,Burgers,2026-03-28,21:34:00,37,840,50,5,Mumbai,UPI,Rahul
+FD10504,C1057,Pizza Hub,Indian,2026-03-20,18:52:00,35,1151,35,5,Pune,Debit Card,Rahul
+FD10505,C1124,Royal Biryani,Indian,2026-01-25,12:54:00,38,620,30,4,Mumbai,Cash,Amit
+FD10506,C1047,Tandoori Treats,Burgers,2026-02-10,12:05:00,28,1265,25,5,Pune,UPI,Arjun
+FD10507,C1244,Tandoori Treats,Pizza,2026-02-17,19:19:00,34,897,50,5,Bengaluru,UPI,Rahul
+FD10508,C1190,Royal Biryani,Indian,2026-01-23,13:09:00,19,209,25,5,Bengaluru,UPI,Sneha
+FD10509,C1086,Green Bowl,Healthy,2026-01-25,17:18:00,36,1066,20,5,Bengaluru,Cash,Sneha
+FD10510,C1237,Spice Garden,Indian,2026-01-22,23:32:00,40,855,35,5,Mumbai,Cash,Vikram
+FD10511,C1081,Royal Biryani,Healthy,2026-03-31,08:16:00,33,618,50,5,Mumbai,UPI,Vikram
+FD10512,C1035,Green Bowl,Pizza,2026-03-09,08:04:00,19,718,25,4,Mumbai,Cash,Arjun
+FD10513,C1234,Pizza Hub,Indian,2026-03-17,23:30:00,45,506,25,4,Pune,Credit Card,Sneha
+FD10514,C1239,Pizza Hub,Indian,2026-03-15,18:03:00,39,906,30,5,Pune,Credit Card,Priya
+FD10515,C1078,Dosa Corner,Indian,2026-03-28,12:13:00,28,845,25,5,Mumbai,UPI,Priya
+FD10516,C1148,Royal Biryani,Indian,2026-01-10,21:00:00,32,692,35,4,Hyderabad,UPI,Amit
+FD10517,C1043,Burger Point,Pizza,2026-03-21,21:05:00,20,485,25,5,Hyderabad,UPI,Neha
+FD10518,C1160,Royal Biryani,South Indian,2026-01-06,18:26:00,25,630,20,5,Bengaluru,UPI,Vikram
+FD10519,C1172,Burger Point,South Indian,2026-02-12,18:51:00,30,757,25,5,Hyderabad,UPI,Priya
+FD10520,C1177,Burger Point,Pizza,2026-02-23,15:46:00,47,724,50,5,Mumbai,UPI,Kiran
+FD10521,C1142,Pizza Hub,Healthy,2026-02-02,10:05:00,29,515,50,5,Mumbai,UPI,Rahul
+FD10522,C1176,Burger Point,Burgers,2026-01-14,18:02:00,41,864,35,5,Hyderabad,Credit Card,Kiran
+FD10523,C1138,Royal Biryani,South Indian,2026-01-18,15:20:00,30,409,30,5,Bengaluru,UPI,Neha
+FD10524,C1204,Spice Garden,Indian,2026-03-16,19:39:00,37,761,40,5,Hyderabad,Credit Card,Rahul
+FD10525,C1044,Tandoori Treats,Pizza,2026-01-29,20:44:00,34,275,25,5,Bengaluru,UPI,Neha
+FD10526,C1120,Pizza Hub,Pizza,2026-01-28,08:49:00,44,724,35,4,Nagpur,Cash,Arjun
+FD10527,C1104,Royal Biryani,Indian,2026-03-25,18:20:00,30,1123,40,5,Hyderabad,UPI,Sneha
+FD10528,C1133,Royal Biryani,Pizza,2026-01-13,14:10:00,19,1166,40,5,Hyderabad,Credit Card,Sneha
+FD10529,C1035,Royal Biryani,South Indian,2026-03-24,21:01:00,21,1009,25,5,Hyderabad,Credit Card,Arjun
+FD10530,C1080,Royal Biryani,South Indian,2026-03-24,14:08:00,30,1074,40,5,Pune,UPI,Rahul
+FD10531,C1238,Pasta House,Indian,2026-02-23,18:03:00,23,204,35,5,Hyderabad,Cash,Amit
+FD10532,C1026,Green Bowl,Burgers,2026-01-15,18:51:00,39,556,50,5,Bengaluru,UPI,Neha
+FD10533,C1158,Royal Biryani,Pizza,2026-01-15,16:16:00,30,957,25,5,Hyderabad,Cash,Kiran
+FD10534,C1166,Royal Biryani,Burgers,2026-01-26,19:49:00,59,1144,35,4,Bengaluru,UPI,Vikram
+FD10535,C1118,Pizza Hub,Burgers,2026-02-21,19:33:00,18,866,40,5,Hyderabad,UPI,Rahul
+FD10536,C1008,Pizza Hub,Indian,2026-01-14,18:32:00,37,1212,25,5,Bengaluru,UPI,Vikram
+FD10537,C1008,Burger Point,South Indian,2026-02-11,19:27:00,24,469,40,5,Hyderabad,Debit Card,Sneha
+FD10538,C1068,Pizza Hub,Desserts,2026-01-11,23:49:00,30,316,20,5,Pune,UPI,Arjun
+FD10539,C1025,Burger Point,Healthy,2026-02-18,16:02:00,36,230,40,3,Mumbai,Cash,Vikram
+FD10540,C1023,Burger Point,Healthy,2026-01-02,17:05:00,12,865,35,5,Hyderabad,UPI,Sneha
+FD10541,C1040,Royal Biryani,Burgers,2026-03-05,08:25:00,37,971,25,5,Nagpur,UPI,Vikram
+FD10542,C1047,Pizza Hub,Pizza,2026-01-05,20:23:00,54,485,20,4,Hyderabad,UPI,Neha
+FD10543,C1209,Tandoori Treats,Indian,2026-01-18,18:32:00,30,1123,40,5,Mumbai,Debit Card,Neha
+FD10544,C1159,Burger Point,Healthy,2026-01-16,16:44:00,38,1066,25,5,Mumbai,Credit Card,Sneha
+FD10545,C1007,Royal Biryani,Indian,2026-03-16,11:35:00,45,580,30,5,Mumbai,UPI,Vikram
+FD10546,C1157,Spice Garden,South Indian,2026-01-05,21:15:00,33,425,20,5,Hyderabad,Credit Card,Amit
+FD10547,C1034,Burger Point,Pizza,2026-02-08,16:19:00,29,1070,50,5,Hyderabad,UPI,Priya
+FD10548,C1105,Spice Garden,Pizza,2026-02-23,19:45:00,12,979,35,5,Hyderabad,UPI,Priya
+FD10549,C1009,Royal Biryani,Pizza,2026-02-16,12:12:00,41,338,50,5,Hyderabad,Cash,Vikram
+FD10550,C1022,Pizza Hub,Desserts,2026-03-03,22:30:00,34,446,20,5,Hyderabad,UPI,Kiran
+FD10551,C1033,Pasta House,Indian,2026-03-14,13:32:00,25,742,25,5,Bengaluru,UPI,Kiran
+FD10552,C1108,Pizza Hub,Indian,2026-02-05,13:45:00,36,774,35,5,Mumbai,Credit Card,Priya
+FD10553,C1115,Green Bowl,Indian,2026-03-16,20:42:00,29,332,35,5,Mumbai,UPI,Neha
+FD10554,C1088,Pizza Hub,Healthy,2026-01-29,21:27:00,30,1334,40,5,Pune,Debit Card,Amit
+FD10555,C1155,Royal Biryani,Desserts,2026-03-30,14:18:00,41,617,50,5,Hyderabad,Cash,Priya
+FD10556,C1180,Burger Point,Indian,2026-02-15,17:22:00,22,608,40,5,Mumbai,Debit Card,Neha
+FD10557,C1182,Burger Point,South Indian,2026-03-08,19:24:00,45,197,20,5,Hyderabad,Cash,Neha
+FD10558,C1144,Pizza Hub,Pizza,2026-03-20,21:13:00,21,1240,25,5,Pune,Debit Card,Kiran
+FD10559,C1136,Spice Garden,Healthy,2026-03-13,16:37:00,28,420,50,5,Pune,UPI,Priya
+FD10560,C1122,Spice Garden,Indian,2026-03-18,17:12:00,54,1383,35,4,Mumbai,Cash,Kiran
+FD10561,C1059,Pasta House,Burgers,2026-02-18,19:38:00,46,754,50,3,Bengaluru,Cash,Kiran
+FD10562,C1121,Burger Point,Healthy,2026-01-04,19:45:00,36,1239,35,5,Hyderabad,Debit Card,Vikram
+FD10563,C1002,Spice Garden,Burgers,2026-02-14,20:57:00,26,349,20,4,Pune,UPI,Amit
+FD10564,C1241,Pasta House,Indian,2026-01-17,18:07:00,30,332,30,5,Hyderabad,Cash,Priya
+FD10565,C1092,Spice Garden,South Indian,2026-03-22,11:45:00,36,1145,40,5,Pune,Credit Card,Arjun
+FD10566,C1189,Burger Point,Desserts,2026-01-22,21:05:00,35,1169,35,5,Nagpur,UPI,Vikram
+FD10567,C1239,Royal Biryani,Burgers,2026-01-21,20:20:00,34,815,20,4,Hyderabad,Debit Card,Kiran
+FD10568,C1124,Dosa Corner,Healthy,2026-01-23,20:10:00,35,161,25,4,Mumbai,UPI,Arjun
+FD10569,C1215,Royal Biryani,Chinese,2026-02-27,11:09:00,33,1327,50,5,Pune,UPI,Amit
+FD10570,C1119,Burger Point,Indian,2026-02-21,13:10:00,21,623,50,5,Hyderabad,Cash,Arjun
+FD10571,C1033,Pasta House,South Indian,2026-03-27,19:02:00,30,1318,40,5,Bengaluru,UPI,Sneha
+FD10572,C1006,Spice Garden,Pizza,2026-02-07,09:49:00,44,1234,20,5,Pune,UPI,Arjun
+FD10573,C1033,Pasta House,Chinese,2026-01-26,23:03:00,21,1209,35,5,Nagpur,UPI,Vikram
+FD10574,C1235,Tandoori Treats,Indian,2026-01-05,16:23:00,33,1001,40,5,Pune,UPI,Priya
+FD10575,C1118,Dosa Corner,Pizza,2026-01-01,19:41:00,27,981,35,5,Bengaluru,Credit Card,Amit
+FD10576,C1079,Pizza Hub,Burgers,2026-02-03,21:59:00,36,801,35,5,Hyderabad,Debit Card,Amit
+FD10577,C1111,Spice Garden,Burgers,2026-03-25,16:51:00,31,151,30,5,Pune,Cash,Vikram
+FD10578,C1063,Royal Biryani,South Indian,2026-02-17,15:08:00,50,616,25,4,Nagpur,UPI,Vikram
+FD10579,C1217,Green Bowl,Desserts,2026-03-22,18:59:00,40,1055,25,4,Pune,Cash,Vikram
+FD10580,C1249,Green Bowl,Indian,2026-01-10,18:39:00,22,1159,40,5,Pune,Debit Card,Rahul
+FD10581,C1021,Dosa Corner,Pizza,2026-01-09,16:10:00,42,836,20,5,Bengaluru,Credit Card,Vikram
+FD10582,C1179,Royal Biryani,Pizza,2026-03-17,18:26:00,27,1028,20,5,Mumbai,UPI,Amit
+FD10583,C1083,Pizza Hub,Burgers,2026-01-10,22:55:00,29,147,30,5,Mumbai,UPI,Rahul
+FD10584,C1011,Burger Point,Burgers,2026-01-05,17:23:00,38,719,40,4,Mumbai,Debit Card,Priya
+FD10585,C1230,Spice Garden,South Indian,2026-02-06,13:11:00,30,769,35,5,Bengaluru,Debit Card,Vikram
+FD10586,C1015,Pizza Hub,Chinese,2026-03-25,16:52:00,44,1262,35,5,Bengaluru,UPI,Neha
+FD10587,C1051,Spice Garden,Indian,2026-03-04,16:57:00,27,518,35,5,Mumbai,Debit Card,Kiran
+FD10588,C1006,Tandoori Treats,Burgers,2026-01-09,12:58:00,29,414,20,5,Hyderabad,UPI,Arjun
+FD10589,C1117,Royal Biryani,Healthy,2026-03-17,13:57:00,28,571,25,5,Hyderabad,UPI,Priya
+FD10590,C1149,Green Bowl,Burgers,2026-03-17,19:52:00,29,338,20,5,Mumbai,Credit Card,Arjun
+FD10591,C1080,Burger Point,Indian,2026-03-14,15:27:00,46,834,40,4,Bengaluru,Cash,Amit
+FD10592,C1017,Royal Biryani,Pizza,2026-03-23,22:11:00,41,942,40,3,Pune,UPI,Arjun
+FD10593,C1029,Tandoori Treats,Pizza,2026-01-22,14:37:00,52,1145,25,4,Hyderabad,Debit Card,Priya
+FD10594,C1233,Dosa Corner,Indian,2026-03-30,11:13:00,58,1364,25,4,Hyderabad,Debit Card,Arjun
+FD10595,C1201,Green Bowl,Chinese,2026-01-29,19:28:00,25,214,25,5,Mumbai,UPI,Kiran
+FD10596,C1234,Tandoori Treats,Pizza,2026-03-14,21:39:00,36,436,50,5,Bengaluru,Cash,Neha
+FD10597,C1132,Green Bowl,Healthy,2026-02-22,15:56:00,23,504,30,5,Hyderabad,Credit Card,Kiran
+FD10598,C1136,Burger Point,Burgers,2026-03-12,13:17:00,27,439,40,5,Mumbai,Cash,Amit
+FD10599,C1196,Dosa Corner,South Indian,2026-02-26,13:15:00,29,1178,30,5,Nagpur,Wallet,Rahul
+FD10600,C1154,Burger Point,Indian,2026-02-27,18:44:00,24,298,40,5,Bengaluru,Credit Card,Neha
