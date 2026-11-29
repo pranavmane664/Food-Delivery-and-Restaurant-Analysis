@@ -1,22 +1,28 @@
+# 🍔 Food Delivery and Restaurant Analysis
 
-## 🚀 Live Project
+## 🚀 Live Dashboard
 
-🔗 **[View Live Food Delivery & Restaurant Analysis Dashboard](https://food-delivery-and-restaurant-analysis-wq67ostwlwrhfurbegwwdt.streamlit.app/)**
+**[Click Here to View Live Food Delivery Dashboard](https://food-delivery-and-restaurant-analysis-wq67ostwlwrhfurbegwwdt.streamlit.app/)**
 
-# Food Delivery and Restaurant Analysis
+## 📊 Project Overview
 
-## Project Overview
-This project analyzes food delivery data to understand customer ordering patterns, restaurant performance, delivery efficiency, customer ratings and revenue trends.
+This project analyzes food delivery data to understand customer ordering patterns, restaurant performance, delivery efficiency, customer ratings, and revenue trends.
 
-## Technologies Used
+An interactive dashboard is developed using Python and Streamlit to explore business performance through data visualization and key performance indicators (KPIs).
+
+## 🛠️ Technologies Used
+
 - Python
 - Pandas
 - NumPy
 - Matplotlib
 - Seaborn
+- Streamlit
 
-## Dataset
-The dataset contains 600 sample food delivery orders with 13 columns, including:
+## 📁 Dataset Details
+
+The dataset contains **600 sample food delivery orders** with 13 columns, including:
+
 - Order ID and Customer ID
 - Restaurant Name and Food Category
 - Order Date and Order Time
@@ -26,7 +32,8 @@ The dataset contains 600 sample food delivery orders with 13 columns, including:
 
 **Note:** This is a synthetic dataset created for educational and portfolio purposes.
 
-## Business Questions
+## 🎯 Business Questions
+
 1. Which restaurant receives the highest number of orders?
 2. Which food category is most popular?
 3. During which hours are orders highest?
@@ -36,7 +43,8 @@ The dataset contains 600 sample food delivery orders with 13 columns, including:
 7. Which restaurant has the highest average order value?
 8. How do orders and revenue change over time?
 
-## Visualizations
+## 📈 Key Visualizations
+
 - Daily Order Trends
 - Restaurant-wise Orders
 - Food Category Distribution
@@ -46,28 +54,59 @@ The dataset contains 600 sample food delivery orders with 13 columns, including:
 - Orders vs Revenue (Twin Y-axis)
 - Correlation Heatmap
 - Hourly Order Analysis
-- Professional Analytics Dashboard
 
-## How to Run the Project
+## 📸 Dashboard Preview
 
-Install required libraries:
+![Food Delivery Dashboard](dashboard.png)
+
+## ⚙️ How to Run the Project
+
+### 1. Clone the Repository
 
 ```bash
-py -m pip install pandas numpy matplotlib seaborn
+git clone https://github.com/pranavmane664/Food-Delivery-and-Restaurant-Analysis.git
 ```
 
-Run the Python file:
+### 2. Open the Project Folder
+
+```bash
+cd Food-Delivery-and-Restaurant-Analysis
+```
+
+### 3. Install Required Libraries
+
+```bash
+py -m pip install -r requirements.txt
+```
+
+### 4. Run the Streamlit Dashboard
+
+```bash
+py -m streamlit run app.py
+```
+
+### 5. Run the Data Analysis Script
 
 ```bash
 py food_delivery_analysis.py
 ```
 
-## Key Skills Demonstrated
+## 💡 Key Skills Demonstrated
+
 - Data Cleaning and Analysis
-- Exploratory Data Analysis
+- Exploratory Data Analysis (EDA)
 - Business Data Analysis
 - Data Visualization
 - Revenue and Performance Analysis
+- Interactive Dashboard Development
+- Python and Data Analytics
 
-## Author
-Pranav Pradip Mane
+## 👨‍💻 Author
+
+**Pranav Pradip Mane**
+
+BCA Graduate | 2026
+
+**GitHub:** [pranavmane664](https://github.com/pranavmane664)
+
+**Live Project:** [Food Delivery and Restaurant Analysis Dashboard](https://food-delivery-and-restaurant-analysis-wq67ostwlwrhfurbegwwdt.streamlit.app/)
