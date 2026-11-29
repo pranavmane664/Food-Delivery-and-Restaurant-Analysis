@@ -48,10 +48,6 @@ The dataset contains 600 sample food delivery orders with 13 columns, including:
 - Hourly Order Analysis
 - Professional Analytics Dashboard
 
-## Dashboard Preview
-
-![Food Delivery Dashboard](dashboard.png)
-
 ## How to Run the Project
 
 Install required libraries:
