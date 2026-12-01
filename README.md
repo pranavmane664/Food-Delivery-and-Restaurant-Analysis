@@ -101,12 +101,11 @@ py food_delivery_analysis.py
 - Interactive Dashboard Development
 - Python and Data Analytics
 
+
 ## 👨‍💻 Author
 
 **Pranav Pradip Mane**
 
-BCA Graduate | 2026
-
 **GitHub:** [pranavmane664](https://github.com/pranavmane664)
 
-**Live Project:** [Food Delivery and Restaurant Analysis Dashboard](https://food-delivery-and-restaurant-analysis-wq67ostwlwrhfurbegwwdt.streamlit.app/)
+BCA Graduate | Python | SQL | Data Analytics | Machine Learning
